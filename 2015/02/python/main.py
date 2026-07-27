@@ -1,8 +1,8 @@
 from pathlib import Path
-from typing import Iterator, Tuple
+from typing import Iterator
 
 
-def parse(data: str) -> Iterator[Tuple[int, int, int]]:
+def parse(data: str) -> Iterator[tuple[int, int, int]]:
     for line in data.splitlines():
         l, w, h = map(int, line.split("x"))
         yield l, w, h
