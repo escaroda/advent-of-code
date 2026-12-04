@@ -5,9 +5,9 @@
 
 https://adventofcode.com/2026
 
-The Last Dance
+The Last Dance. This time I don't care about language, but I do practice Helix editor.
 
-Runtime: Python 3.13.2
+Runtime: Python 3.15.2
 
 
 ## 2025
